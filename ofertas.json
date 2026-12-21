@@ -348,5 +348,15 @@
     "desconto": "-50%",
     "link": "https://s.shopee.com.br/70MePiYXTh",
     "imagem": "img/2026-12-21-1200.jpg"
+  },
+  {
+    "data": "2026-12-21",
+    "hora": "13:00",
+    "produto": "Escova Elétrica a Vapor 3 em 1 para Cabelo (cor Branco)",
+    "preco_de": "R$ 69,99",
+    "preco_por": "R$ 34,59",
+    "desconto": "-51%",
+    "link": "https://s.shopee.com.br/3VmmJQjF4Y",
+    "imagem": "img/2026-12-21-1300.jpg"
   }
 ]
