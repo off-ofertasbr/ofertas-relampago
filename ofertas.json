@@ -308,5 +308,15 @@
     "desconto": "-74%",
     "link": "https://s.shopee.com.br/6VQNYewV2R",
     "imagem": "img/2026-12-21-0800.jpg"
+  },
+  {
+    "data": "2026-12-21",
+    "hora": "09:00",
+    "produto": "Bolsa de Viagem Esportiva Grande Capacidade com Alça Lateral",
+    "preco_de": "R$ 70,00",
+    "preco_por": "R$ 42,99",
+    "desconto": "-39%",
+    "link": "https://s.shopee.com.br/6AnXDgKnAQ",
+    "imagem": "img/2026-12-21-0900.jpg"
   }
 ]
