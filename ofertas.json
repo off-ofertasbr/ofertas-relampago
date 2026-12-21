@@ -388,5 +388,15 @@
     "desconto": "-49%",
     "link": "https://s.shopee.com.br/7fcLTcSEjS",
     "imagem": "img/2026-12-21-1600.jpg"
+  },
+  {
+    "data": "2026-12-21",
+    "hora": "17:00",
+    "produto": "Barbeador Elétrico 3 em 1 Aparador e Depilador de Pelos",
+    "preco_de": "R$ 70,00",
+    "preco_por": "R$ 51,99",
+    "desconto": "-26%",
+    "link": "https://s.shopee.com.br/9fNPv3NIRS",
+    "imagem": "img/2026-12-21-1700.jpg"
   }
 ]
