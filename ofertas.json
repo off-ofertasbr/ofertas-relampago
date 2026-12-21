@@ -338,5 +338,15 @@
     "desconto": "-65%",
     "link": "https://s.shopee.com.br/6VQNkUCIwp",
     "imagem": "img/2026-12-21-1100.jpg"
+  },
+  {
+    "data": "2026-12-21",
+    "hora": "12:00",
+    "produto": "Kit Utensílios de Cozinha 19 Peças Silicone + Facas com Suporte",
+    "preco_de": "R$ 129,00",
+    "preco_por": "R$ 64,00 com cupom",
+    "desconto": "-50%",
+    "link": "https://s.shopee.com.br/70MePiYXTh",
+    "imagem": "img/2026-12-21-1200.jpg"
   }
 ]
