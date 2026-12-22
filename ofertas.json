@@ -488,5 +488,15 @@
   "desconto": "-69%",
   "link": "https://s.shopee.com.br/4LLulHShVJ",
   "imagem": "img/2026-12-22-1100.jpg"
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "12:00",
+  "produto": "Limpador Dental Ultrassônico Doméstico (humanos e pets)",
+  "preco_de": "R$ 100,00",
+  "preco_por": "R$ 66,59",
+  "desconto": "-33%",
+  "link": "https://s.shopee.com.br/5qAicbnSr6",
+  "imagem": "img/2026-12-22-1200.jpg"
  }
 ]
