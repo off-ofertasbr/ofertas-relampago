@@ -918,5 +918,15 @@
     "desconto": "",
     "link": "https://s.shopee.com.br/4qIG24Uv21",
     "imagem": "img/2026-12-25-0900.jpg"
+  },
+  {
+    "data": "2026-12-25",
+    "hora": "10:00",
+    "produto": "Kit Alicate Crimpar Prensa-Terminal + Descascador Automático + 1.200 Terminais Ilhós (0,25 a 10mm²)",
+    "preco_de": "R$ 99,00",
+    "preco_por": "R$ 69,98",
+    "desconto": "-29%",
+    "link": "https://s.shopee.com.br/40j95HmbNp",
+    "imagem": "img/2026-12-25-1000.jpg"
   }
 ]
