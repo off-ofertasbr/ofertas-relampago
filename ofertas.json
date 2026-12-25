@@ -928,5 +928,15 @@
     "desconto": "-29%",
     "link": "https://s.shopee.com.br/40j95HmbNp",
     "imagem": "img/2026-12-25-1000.jpg"
+  },
+  {
+    "data": "2026-12-25",
+    "hora": "11:00",
+    "produto": "Escova de Limpeza Elétrica Giratória 9 em 1 Recarregável USB com Cabo Alongador",
+    "preco_de": "R$ 200,00",
+    "preco_por": "R$ 69,99",
+    "desconto": "-65%",
+    "link": "https://s.shopee.com.br/20y4mF1TVk",
+    "imagem": "img/2026-12-25-1100.jpg"
   }
 ]
