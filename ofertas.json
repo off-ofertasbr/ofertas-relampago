@@ -1238,5 +1238,15 @@
     "desconto": "-3%",
     "link": "https://s.shopee.com.br/5VY8imFAfM",
     "imagem": "img/2027-01-01-2000.jpg"
+  },
+  {
+    "data": "2027-01-02",
+    "hora": "08:00",
+    "produto": "Óculos Profissional de Natação Antiembaçante com Protetor de Ouvido – Mergulho Piscina Mar (1 unidade)",
+    "preco_de": "R$ 60,00",
+    "preco_por": "R$ 26,70",
+    "desconto": "-56%",
+    "link": "https://s.shopee.com.br/Lq3LNvJCU",
+    "imagem": "img/2027-01-02-0800.jpg"
   }
 ]
